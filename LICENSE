@@ -1,0 +1,9 @@
+Educational course material
+
+The implementation and initial package templates are adapted from:
+https://gitee.com/lundechen/data_engineering_master_2026_fall
+Session 6, practice-1-python-packaging.md, revision 45a305b.
+Original material is credited to the course authors. Student adaptation:
+Liu Zimeng, 26723805, 2026. Reuse of original code remains subject to the
+course authors' applicable permissions. This notice does not assert a new
+blanket license over their work. This package has not been published to PyPI.

@@ -1,0 +1,56 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-8.3.5, pluggy-1.7.0 -- D:\postgraduate\course\Data Engineering\session6_packaging\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\postgraduate\course\Data Engineering\session6_packaging
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-6.0.0
+collecting ... collected 20 items
+
+tests/test_data.py::TestDataLoading::test_load_mnist_from_csv PASSED     [  5%]
+tests/test_layers.py::TestLayer::test_forward PASSED                     [ 10%]
+tests/test_layers.py::TestLayer::test_backward PASSED                    [ 15%]
+tests/test_layers.py::TestDense::test_initialization PASSED              [ 20%]
+tests/test_layers.py::TestDense::test_forward_shape PASSED               [ 25%]
+tests/test_layers.py::TestDense::test_backward_updates_weights PASSED    [ 30%]
+tests/test_layers.py::TestReLU::test_forward_positive PASSED             [ 35%]
+tests/test_layers.py::TestReLU::test_forward_negative PASSED             [ 40%]
+tests/test_layers.py::TestReLU::test_forward_mixed PASSED                [ 45%]
+tests/test_layers.py::TestReLU::test_backward PASSED                     [ 50%]
+tests/test_numerics_and_api.py::test_public_import_routes PASSED         [ 55%]
+tests/test_numerics_and_api.py::test_dense_input_gradient_uses_old_weights PASSED [ 60%]
+tests/test_numerics_and_api.py::test_extreme_softmax_and_loss PASSED     [ 65%]
+tests/test_numerics_and_api.py::test_crossentropy_gradient_by_finite_difference PASSED [ 70%]
+tests/test_numerics_and_api.py::test_stable_sigmoid PASSED               [ 75%]
+tests/test_numerics_and_api.py::test_loader_preserves_rows_and_does_not_reset_global_rng[False] PASSED [ 80%]
+tests/test_numerics_and_api.py::test_loader_preserves_rows_and_does_not_reset_global_rng[True] PASSED [ 85%]
+tests/test_training.py::TestTraining::test_forward_pass PASSED           [ 90%]
+tests/test_training.py::TestTraining::test_predict PASSED                [ 95%]
+tests/test_training.py::TestTraining::test_train_reduces_loss PASSED     [100%]
+
+- generated xml file: D:\postgraduate\course\Data Engineering\session6_packaging\reports\tests.xml -
+
+---------- coverage: platform win32, python 3.12.10-final-0 ----------
+Name                                      Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------------
+simple_nn_utseus\__init__.py                  8      0   100%
+simple_nn_utseus\data\__init__.py             2      0   100%
+simple_nn_utseus\data\_preprocessing.py      16      3    81%   7, 13, 16
+simple_nn_utseus\data\mnist_loader.py        23      2    91%   13, 16
+simple_nn_utseus\layers\__init__.py           4      0   100%
+simple_nn_utseus\layers\_utils.py             5      1    80%   12
+simple_nn_utseus\layers\activation.py        17      1    94%   40
+simple_nn_utseus\layers\base.py               6      0   100%
+simple_nn_utseus\layers\dense.py             18      0   100%
+simple_nn_utseus\losses\__init__.py           2      0   100%
+simple_nn_utseus\losses\crossentropy.py      21      3    86%   15, 17, 19
+simple_nn_utseus\training\__init__.py         2      0   100%
+simple_nn_utseus\training\_metrics.py         8      5    38%   7, 12-15
+simple_nn_utseus\training\trainer.py         34     11    68%   83-107
+simple_nn_utseus\utils\__init__.py            2      0   100%
+simple_nn_utseus\utils\helpers.py            13     10    23%   12, 22-31
+-----------------------------------------------------------------------
+TOTAL                                       181     36    80%
+Coverage XML written to file reports/coverage.xml
+
+============================= 20 passed in 15.44s =============================

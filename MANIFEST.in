@@ -1,0 +1,5 @@
+include constraints.txt
+include mnist_train.csv mnist_test.csv
+include verify_installation.py import_examples.py
+recursive-include examples *.py
+recursive-include tests *.py

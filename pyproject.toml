@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simple_nn_utseus"
+version = "0.1.0"
+description = "Educational NumPy neural network package for Session 6"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-Course-Educational"
+license-files = ["LICENSE"]
+authors = [{name = "Liu Zimeng"}]
+dependencies = ["numpy>=1.23", "pandas>=1.5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=5", "build>=1.2", "twine>=6"]
+
+[project.urls]
+Repository = "https://github.com/liuzimeng222-sys/simple-nn-utseus"
+
+[tool.setuptools.packages.find]
+include = ["simple_nn_utseus*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

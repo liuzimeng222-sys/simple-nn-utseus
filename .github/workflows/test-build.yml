@@ -1,0 +1,35 @@
+name: Test and Build Package
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Editable installation
+        run: python -m pip install -e '.[dev]' -c constraints.txt
+      - name: Test package
+        run: python -m pytest -v
+      - name: Build and check distributions
+        run: |
+          python -m build
+          python -m twine check dist/*
+      - name: Install wheel into isolated target
+        run: |
+          python -m venv /tmp/package-check
+          /tmp/package-check/bin/python -m pip install dist/*.whl -c constraints.txt
+          cd /tmp
+          /tmp/package-check/bin/python -I -c "from simple_nn_utseus import Dense, ReLU; import simple_nn_utseus; print(simple_nn_utseus.__version__); print(Dense(2,1).weights.shape)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: python-distributions
+          path: dist/*

@@ -61,4 +61,9 @@ sample, an isolated RNG for the validation split, stable Sigmoid and log-sum-exp
 loss calculation, and recorded example results. Core layer/training APIs follow
 the instructor's package design.
 
+Recorded local run: 20 tests passed; 50 full-batch epochs produced 86.44% training,
+84.33% validation and 82.20% held-out test accuracy. These are results on the
+provided course subsets, not the complete standard MNIST benchmark. Raw logs and
+metrics are in `reports/`.
+
 Source: [course packaging exercise](https://gitee.com/lundechen/data_engineering_master_2026_fall/blob/master/session-6/practice-1-python-packaging.md), revision `45a305b`.

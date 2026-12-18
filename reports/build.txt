@@ -1,0 +1,186 @@
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=77
+  - wheel
+* Getting build dependencies for sdist...
+running egg_info
+writing simple_nn_utseus.egg-info\PKG-INFO
+writing dependency_links to simple_nn_utseus.egg-info\dependency_links.txt
+writing requirements to simple_nn_utseus.egg-info\requires.txt
+writing top-level names to simple_nn_utseus.egg-info\top_level.txt
+reading manifest file 'simple_nn_utseus.egg-info\SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'simple_nn_utseus.egg-info\SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+  - wheel==0.48.0
+* Building sdist...
+running sdist
+running egg_info
+writing simple_nn_utseus.egg-info\PKG-INFO
+writing dependency_links to simple_nn_utseus.egg-info\dependency_links.txt
+writing requirements to simple_nn_utseus.egg-info\requires.txt
+writing top-level names to simple_nn_utseus.egg-info\top_level.txt
+reading manifest file 'simple_nn_utseus.egg-info\SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'simple_nn_utseus.egg-info\SOURCES.txt'
+running check
+creating simple_nn_utseus-0.1.0
+creating simple_nn_utseus-0.1.0\examples
+creating simple_nn_utseus-0.1.0\simple_nn_utseus
+creating simple_nn_utseus-0.1.0\simple_nn_utseus.egg-info
+creating simple_nn_utseus-0.1.0\simple_nn_utseus\data
+creating simple_nn_utseus-0.1.0\simple_nn_utseus\layers
+creating simple_nn_utseus-0.1.0\simple_nn_utseus\losses
+creating simple_nn_utseus-0.1.0\simple_nn_utseus\training
+creating simple_nn_utseus-0.1.0\simple_nn_utseus\utils
+creating simple_nn_utseus-0.1.0\tests
+copying files to simple_nn_utseus-0.1.0...
+copying LICENSE -> simple_nn_utseus-0.1.0
+copying MANIFEST.in -> simple_nn_utseus-0.1.0
+copying README.md -> simple_nn_utseus-0.1.0
+copying constraints.txt -> simple_nn_utseus-0.1.0
+copying import_examples.py -> simple_nn_utseus-0.1.0
+copying mnist_test.csv -> simple_nn_utseus-0.1.0
+copying mnist_train.csv -> simple_nn_utseus-0.1.0
+copying pyproject.toml -> simple_nn_utseus-0.1.0
+copying verify_installation.py -> simple_nn_utseus-0.1.0
+copying examples\train_mnist_example.py -> simple_nn_utseus-0.1.0\examples
+copying simple_nn_utseus\__init__.py -> simple_nn_utseus-0.1.0\simple_nn_utseus
+copying simple_nn_utseus.egg-info\PKG-INFO -> simple_nn_utseus-0.1.0\simple_nn_utseus.egg-info
+copying simple_nn_utseus.egg-info\SOURCES.txt -> simple_nn_utseus-0.1.0\simple_nn_utseus.egg-info
+copying simple_nn_utseus.egg-info\dependency_links.txt -> simple_nn_utseus-0.1.0\simple_nn_utseus.egg-info
+copying simple_nn_utseus.egg-info\requires.txt -> simple_nn_utseus-0.1.0\simple_nn_utseus.egg-info
+copying simple_nn_utseus.egg-info\top_level.txt -> simple_nn_utseus-0.1.0\simple_nn_utseus.egg-info
+copying simple_nn_utseus\data\__init__.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\data
+copying simple_nn_utseus\data\_preprocessing.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\data
+copying simple_nn_utseus\data\mnist_loader.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\data
+copying simple_nn_utseus\layers\__init__.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\layers
+copying simple_nn_utseus\layers\_utils.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\layers
+copying simple_nn_utseus\layers\activation.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\layers
+copying simple_nn_utseus\layers\base.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\layers
+copying simple_nn_utseus\layers\dense.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\layers
+copying simple_nn_utseus\losses\__init__.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\losses
+copying simple_nn_utseus\losses\crossentropy.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\losses
+copying simple_nn_utseus\training\__init__.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\training
+copying simple_nn_utseus\training\_metrics.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\training
+copying simple_nn_utseus\training\trainer.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\training
+copying simple_nn_utseus\utils\__init__.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\utils
+copying simple_nn_utseus\utils\helpers.py -> simple_nn_utseus-0.1.0\simple_nn_utseus\utils
+copying tests\__init__.py -> simple_nn_utseus-0.1.0\tests
+copying tests\test_data.py -> simple_nn_utseus-0.1.0\tests
+copying tests\test_layers.py -> simple_nn_utseus-0.1.0\tests
+copying tests\test_numerics_and_api.py -> simple_nn_utseus-0.1.0\tests
+copying tests\test_training.py -> simple_nn_utseus-0.1.0\tests
+Writing simple_nn_utseus-0.1.0\setup.cfg
+Creating tar archive
+removing 'simple_nn_utseus-0.1.0' (and everything under it)
+* Building wheel from sdist
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=77
+  - wheel
+* Getting build dependencies for wheel...
+running egg_info
+writing simple_nn_utseus.egg-info\PKG-INFO
+writing dependency_links to simple_nn_utseus.egg-info\dependency_links.txt
+writing requirements to simple_nn_utseus.egg-info\requires.txt
+writing top-level names to simple_nn_utseus.egg-info\top_level.txt
+reading manifest file 'simple_nn_utseus.egg-info\SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'simple_nn_utseus.egg-info\SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+  - wheel==0.48.0
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build\lib\simple_nn_utseus
+copying simple_nn_utseus\__init__.py -> build\lib\simple_nn_utseus
+creating build\lib\simple_nn_utseus\data
+copying simple_nn_utseus\data\mnist_loader.py -> build\lib\simple_nn_utseus\data
+copying simple_nn_utseus\data\_preprocessing.py -> build\lib\simple_nn_utseus\data
+copying simple_nn_utseus\data\__init__.py -> build\lib\simple_nn_utseus\data
+creating build\lib\simple_nn_utseus\layers
+copying simple_nn_utseus\layers\activation.py -> build\lib\simple_nn_utseus\layers
+copying simple_nn_utseus\layers\base.py -> build\lib\simple_nn_utseus\layers
+copying simple_nn_utseus\layers\dense.py -> build\lib\simple_nn_utseus\layers
+copying simple_nn_utseus\layers\_utils.py -> build\lib\simple_nn_utseus\layers
+copying simple_nn_utseus\layers\__init__.py -> build\lib\simple_nn_utseus\layers
+creating build\lib\simple_nn_utseus\losses
+copying simple_nn_utseus\losses\crossentropy.py -> build\lib\simple_nn_utseus\losses
+copying simple_nn_utseus\losses\__init__.py -> build\lib\simple_nn_utseus\losses
+creating build\lib\simple_nn_utseus\training
+copying simple_nn_utseus\training\trainer.py -> build\lib\simple_nn_utseus\training
+copying simple_nn_utseus\training\_metrics.py -> build\lib\simple_nn_utseus\training
+copying simple_nn_utseus\training\__init__.py -> build\lib\simple_nn_utseus\training
+creating build\lib\simple_nn_utseus\utils
+copying simple_nn_utseus\utils\helpers.py -> build\lib\simple_nn_utseus\utils
+copying simple_nn_utseus\utils\__init__.py -> build\lib\simple_nn_utseus\utils
+running egg_info
+writing simple_nn_utseus.egg-info\PKG-INFO
+writing dependency_links to simple_nn_utseus.egg-info\dependency_links.txt
+writing requirements to simple_nn_utseus.egg-info\requires.txt
+writing top-level names to simple_nn_utseus.egg-info\top_level.txt
+reading manifest file 'simple_nn_utseus.egg-info\SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'simple_nn_utseus.egg-info\SOURCES.txt'
+installing to build\bdist.win-amd64\wheel
+running install
+running install_lib
+creating build\bdist.win-amd64\wheel
+creating build\bdist.win-amd64\wheel\simple_nn_utseus
+creating build\bdist.win-amd64\wheel\simple_nn_utseus\data
+copying build\lib\simple_nn_utseus\data\mnist_loader.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\data
+copying build\lib\simple_nn_utseus\data\_preprocessing.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\data
+copying build\lib\simple_nn_utseus\data\__init__.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\data
+creating build\bdist.win-amd64\wheel\simple_nn_utseus\layers
+copying build\lib\simple_nn_utseus\layers\activation.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\layers
+copying build\lib\simple_nn_utseus\layers\base.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\layers
+copying build\lib\simple_nn_utseus\layers\dense.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\layers
+copying build\lib\simple_nn_utseus\layers\_utils.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\layers
+copying build\lib\simple_nn_utseus\layers\__init__.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\layers
+creating build\bdist.win-amd64\wheel\simple_nn_utseus\losses
+copying build\lib\simple_nn_utseus\losses\crossentropy.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\losses
+copying build\lib\simple_nn_utseus\losses\__init__.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\losses
+creating build\bdist.win-amd64\wheel\simple_nn_utseus\training
+copying build\lib\simple_nn_utseus\training\trainer.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\training
+copying build\lib\simple_nn_utseus\training\_metrics.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\training
+copying build\lib\simple_nn_utseus\training\__init__.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\training
+creating build\bdist.win-amd64\wheel\simple_nn_utseus\utils
+copying build\lib\simple_nn_utseus\utils\helpers.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\utils
+copying build\lib\simple_nn_utseus\utils\__init__.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus\utils
+copying build\lib\simple_nn_utseus\__init__.py -> build\bdist.win-amd64\wheel\.\simple_nn_utseus
+running install_egg_info
+Copying simple_nn_utseus.egg-info to build\bdist.win-amd64\wheel\.\simple_nn_utseus-0.1.0-py3.12.egg-info
+running install_scripts
+creating build\bdist.win-amd64\wheel\simple_nn_utseus-0.1.0.dist-info\WHEEL
+creating 'D:\\postgraduate\\course\\Data Engineering\\session6_packaging\\dist\\.tmp-63s50faf\\simple_nn_utseus-0.1.0-py3-none-any.whl' and adding 'build\\bdist.win-amd64\\wheel' to it
+adding 'simple_nn_utseus/__init__.py'
+adding 'simple_nn_utseus/data/__init__.py'
+adding 'simple_nn_utseus/data/_preprocessing.py'
+adding 'simple_nn_utseus/data/mnist_loader.py'
+adding 'simple_nn_utseus/layers/__init__.py'
+adding 'simple_nn_utseus/layers/_utils.py'
+adding 'simple_nn_utseus/layers/activation.py'
+adding 'simple_nn_utseus/layers/base.py'
+adding 'simple_nn_utseus/layers/dense.py'
+adding 'simple_nn_utseus/losses/__init__.py'
+adding 'simple_nn_utseus/losses/crossentropy.py'
+adding 'simple_nn_utseus/training/__init__.py'
+adding 'simple_nn_utseus/training/_metrics.py'
+adding 'simple_nn_utseus/training/trainer.py'
+adding 'simple_nn_utseus/utils/__init__.py'
+adding 'simple_nn_utseus/utils/helpers.py'
+adding 'simple_nn_utseus-0.1.0.dist-info/licenses/LICENSE'
+adding 'simple_nn_utseus-0.1.0.dist-info/METADATA'
+adding 'simple_nn_utseus-0.1.0.dist-info/WHEEL'
+adding 'simple_nn_utseus-0.1.0.dist-info/top_level.txt'
+adding 'simple_nn_utseus-0.1.0.dist-info/RECORD'
+removing build\bdist.win-amd64\wheel
+Successfully built simple_nn_utseus-0.1.0.tar.gz and simple_nn_utseus-0.1.0-py3-none-any.whl

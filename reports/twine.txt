@@ -1,0 +1,4 @@
+Checking D:\postgraduate\course\Data 
+Engineering\session6_packaging\dist\simple_nn_utseus-0.1.0-py3-none-any.whl: PASSED
+Checking D:\postgraduate\course\Data 
+Engineering\session6_packaging\dist\simple_nn_utseus-0.1.0.tar.gz: PASSED
